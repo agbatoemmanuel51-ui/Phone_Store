@@ -6,6 +6,11 @@
 
 Ce projet a été réalisé dans le cadre du projet ECU4 Framework Bootstrap. Il permet aux visiteurs de découvrir différents téléphones, de consulter leurs prix, de rechercher des produits et de gérer un panier.
 
+## Liens du projet
+
+- **Dépôt GitHub :** https://github.com/agbatoemmanuel51-ui/Phone_Store
+- **Site web en ligne :** https://agbatoemmanuel51-ui.github.io/Phone_Store/
+
 ## Fonctionnalités principales
 
 - Présentation de la boutique sur la page d'accueil.
@@ -92,16 +97,12 @@ Le fichier CSS compilé est :
 - **Produits :** catalogue, recherche, filtres et panier.
 - **Contact :** formulaire de contact avec validation.
 
-## Publication du projet
-
-Le site peut être publié gratuitement avec GitHub Pages.
-
-Lien du site : À compléter après publication.
 ## Utilisation de l'intelligence artificielle
 
 Dans le cadre de la réalisation du projet **Phone Store**, l'outil d'intelligence artificielle **ChatGPT, développé par OpenAI**, a été utilisé comme assistant.
 
 Il a notamment servi à :
+
 - Comprendre certaines notions de HTML, CSS, Bootstrap et JavaScript.
 - Obtenir de l'aide pour corriger des erreurs.
 - Améliorer la structure et le design du site.
@@ -113,13 +114,15 @@ Le code a été réalisé avec cette assistance, puis testé et adapté au fur e
 
 Les images utilisées dans le projet Phone Store ont été sélectionnées avec l'aide de ChatGPT (OpenAI).
 
-Elles proviennent notamment de plateformes de partage d'images telles que Unsplash. Elles sont utilisées à des fins de présentation du projet.
+Les sources exactes des images devront être indiquées selon leurs provenances respectives, notamment les plateformes comme Unsplash lorsque celles-ci ont effectivement été utilisées.
 
-Outil d'assistance : ChatGPT (OpenAI).
 ## Auteur
 
 Projet réalisé dans le cadre du projet ECU4 Bootstrap.
 
-Nom des etudiants du binome:AGBATO EMMANUEL ET VIEDENOU ANGE.
+**Membres du binôme :**
+- AGBATO Emmanuel
+- VIEDENOU Ange
 
-Année : 2026.
+**Année :** 2026
+
