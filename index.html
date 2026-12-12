@@ -1,0 +1,430 @@
+
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Phone Store, votre boutique de téléphones et accessoires. Découvrez nos smartphones.">
+
+    <title>Accueil | Phone Store</title>
+
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+            <div class="container">
+
+                <a class="navbar-brand fw-bold text-primary" href="index.html">
+                    PHONE STORE
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false"
+                    aria-label="Afficher le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">
+                                Accueil
+                            </a>
+                        </li>
+                         <li class="nav-item">
+                         <a class="nav-link" href="a-propos.html">
+                          À propos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="produits.html">
+                                Nos produits
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">
+                                Contact
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <button id="basculeTheme"
+                        class="btn btn-outline-secondary btn-sm ms-lg-3"
+                        type="button">
+                        Mode sombre
+                    </button>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero text-white">
+            <div class="container text-center">
+
+                <h1 class="display-4 fw-bold">
+                    Bienvenue chez Phone Store
+                </h1>
+
+                <p class="lead mt-3">
+                    Découvrez les meilleurs smartphones au meilleur prix.
+                </p>
+
+                <a href="produits.html" class="btn btn-brand btn-lg mt-3">
+                    Découvrir nos produits
+                </a>
+
+                <a href="contact.html" class="btn btn-outline-light btn-lg mt-3">
+                    Nous contacter
+                </a>
+
+            </div>
+        </section>
+
+        <!-- CARROUSEL BOOTSTRAP -->
+        <section class="container py-5">
+
+            <h2 class="text-center fw-bold mb-4">
+                Découvrez Phone Store
+            </h2>
+
+            <div id="carouselPhoneStore"
+                class="carousel slide"
+                data-bs-ride="carousel">
+
+                <div class="carousel-inner rounded shadow">
+
+                    <div class="carousel-item active">
+                        <div class="bg-dark text-white text-center p-5">
+                            <h3>Les meilleurs smartphones</h3>
+                            <p>Découvrez notre sélection de téléphones.</p>
+                            <a href="produits.html" class="btn btn-brand">
+                                Voir les produits
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="bg-secondary text-white text-center p-5">
+                            <h3>Des prix intéressants</h3>
+                            <p>Des téléphones adaptés à votre budget.</p>
+                            <a href="produits.html" class="btn btn-light">
+                                Découvrir
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="bg-dark text-white text-center p-5">
+                            <h3>Un service à votre écoute</h3>
+                            <p>Notre équipe est disponible pour vous aider.</p>
+                            <a href="contact.html" class="btn btn-brand">
+                                Nous contacter
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button"
+                    data-bs-target="#carouselPhoneStore"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                    <span class="visually-hidden">Précédent</span>
+                </button>
+
+                <button class="carousel-control-next" type="button"
+                    data-bs-target="#carouselPhoneStore"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                    <span class="visually-hidden">Suivant</span>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- PRESENTATION -->
+        <section class="py-5">
+
+            <div class="container">
+
+                <div class="text-center mb-5">
+                    <h2 class="fw-bold">Pourquoi choisir Phone Store ?</h2>
+                    <p class="text-body-secondary">
+                        Votre satisfaction est notre priorité.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-md-4">
+                        <div class="card h-100 p-3 text-center">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Produits de qualité</h3>
+                                <p class="text-body-secondary">
+                                    Découvrez une sélection de smartphones
+                                    adaptés à vos besoins.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 p-3 text-center">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Prix intéressants</h3>
+                                <p class="text-body-secondary">
+                                    Profitez de prix accessibles sur
+                                    plusieurs modèles de téléphones.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card h-100 p-3 text-center">
+                            <div class="card-body">
+                                <h3 class="h5 fw-bold">Service client</h3>
+                                <p class="text-body-secondary">
+                                    Notre équipe est disponible pour
+                                    répondre à vos questions.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+<!-- NOS PRODUITS POPULAIRES -->
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h2 class="fw-bold">Nos produits populaires</h2>
+            <p class="text-body-secondary">
+                Découvrez quelques-uns de nos smartphones préférés.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- IPHONE -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+        <img
+    src="https://commons.wikimedia.org/wiki/Special:Redirect/file/Apple_iPhone_15.jpg"
+    class="card-img-top"
+    alt="iPhone 15"
+    style="height: 220px; object-fit: cover;"
+         >
+                    <div class="card-body text-center">
+                        <h3 class="h5 fw-bold">iPhone 15</h3>
+                        <p class="text-primary fw-bold">
+                            450 000 FCFA
+                        </p>
+                        <a href="produits.html" class="btn btn-brand">
+                            Voir le produit
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- SAMSUNG -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600"
+                        class="card-img-top"
+                        alt="Smartphone Samsung"
+                        style="height: 250px; object-fit: contain; padding: 15px;">
+
+                    <div class="card-body text-center">
+                        <h3 class="h5 fw-bold">Samsung Galaxy</h3>
+                        <p class="text-primary fw-bold">
+                            350 000 FCFA
+                        </p>
+                        <a href="produits.html" class="btn btn-brand">
+                            Voir le produit
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- XIAOMI -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+                        class="card-img-top"
+                        alt="Smartphone Xiaomi"
+                        style="height: 250px; object-fit: contain; padding: 15px;">
+
+                    <div class="card-body text-center">
+                        <h3 class="h5 fw-bold">Xiaomi Redmi</h3>
+                        <p class="text-primary fw-bold">
+                            120 000 FCFA
+                        </p>
+                        <a href="produits.html" class="btn btn-brand">
+                            Voir le produit
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- FAQ : ACCORDEON BOOTSTRAP -->
+        <section class="py-5 bg-body-tertiary">
+
+            <div class="container">
+
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold">Questions fréquentes</h2>
+                    <p class="text-body-secondary">
+                        Retrouvez les réponses aux questions de nos clients.
+                    </p>
+                </div>
+
+                <div class="accordion" id="faqPhoneStore">
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#questionUn"
+                                aria-expanded="true"
+                                aria-controls="questionUn">
+                                Quels types de téléphones vendez-vous ?
+                            </button>
+                        </h3>
+
+                        <div id="questionUn"
+                            class="accordion-collapse collapse show"
+                            data-bs-parent="#faqPhoneStore">
+
+                            <div class="accordion-body">
+                                Nous proposons plusieurs marques de smartphones,
+                                notamment Apple, Samsung et Xiaomi.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#questionDeux"
+                                aria-expanded="false"
+                                aria-controls="questionDeux">
+                                Comment consulter les produits disponibles ?
+                            </button>
+                        </h3>
+
+                        <div id="questionDeux"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#faqPhoneStore">
+
+                            <div class="accordion-body">
+                                Rendez-vous sur la page Nos produits pour
+                                découvrir notre catalogue.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed"
+                                type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#questionTrois"
+                                aria-expanded="false"
+                                aria-controls="questionTrois">
+                                Comment contacter Phone Store ?
+                            </button>
+                        </h3>
+
+                        <div id="questionTrois"
+                            class="accordion-collapse collapse"
+                            data-bs-parent="#faqPhoneStore">
+
+                            <div class="accordion-body">
+                                Vous pouvez nous contacter directement
+                                en utilisant le formulaire de la page Contact.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- APPEL A L'ACTION -->
+        <section class="py-5">
+
+            <div class="container text-center">
+
+                <h2 class="fw-bold">
+                    Vous recherchez un nouveau téléphone ?
+                </h2>
+
+                <p class="text-body-secondary">
+                    Consultez notre catalogue et trouvez votre prochain smartphone.
+                </p>
+
+                <a href="produits.html" class="btn btn-primary btn-lg">
+                    Voir nos produits
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="py-4 bg-dark text-white">
+        <div class="container text-center">
+            <p class="mb-0">
+                © 2026 Phone Store. Tous droits réservés.
+            </p>
+        </div>
+    </footer>
+
+    <!-- BOOTSTRAP JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JAVASCRIPT PERSONNALISE -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

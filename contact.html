@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contactez Phone Store pour vos commandes et demandes d'informations.">
+
+    <title>Contact - Phone Store</title>
+
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+            <div class="container">
+
+                <a class="navbar-brand fw-bold text-primary" href="index.html">
+                    PHONE STORE
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false"
+                    aria-label="Afficher le menu">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Accueil</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="produits.html">Nos produits</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page"
+                                href="contact.html">Contact</a>
+                        </li>
+
+                    </ul>
+
+                    <!-- BOUTON THEME -->
+                    <button id="basculeTheme"
+                        class="btn btn-outline-secondary btn-sm ms-lg-3"
+                        type="button">
+                        Mode sombre
+                    </button>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+
+        <section class="py-5">
+
+            <div class="container" style="max-width: 750px;">
+
+                <div class="text-center mb-4">
+
+                    <h1 class="fw-bold">Contactez-nous</h1>
+
+                    <p class="text-body-secondary">
+                        Besoin d'un renseignement ou envie de commander ?
+                        Nous sommes à votre écoute.
+                    </p>
+
+                </div>
+
+                <!-- FORMULAIRE -->
+                <form id="formContact"
+                    class="row g-3 needs-validation" novalidate>
+
+                    <div class="col-md-6">
+
+                        <label for="nom" class="form-label">
+                            Nom complet
+                        </label>
+
+                        <input type="text" class="form-control"
+                            id="nom" autocomplete="name" required>
+
+                        <div class="invalid-feedback">
+                            Veuillez saisir votre nom.
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="email" class="form-label">
+                            Adresse e-mail
+                        </label>
+
+                        <input type="email" class="form-control"
+                            id="email" autocomplete="email" required>
+
+                        <div class="invalid-feedback">
+                            Veuillez saisir une adresse e-mail valide.
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="telephone" class="form-label">
+                            Téléphone
+                        </label>
+
+                        <input type="tel" class="form-control"
+                            id="telephone" autocomplete="tel" required>
+
+                        <div class="invalid-feedback">
+                            Veuillez saisir votre numéro de téléphone.
+                        </div>
+
+                    </div>
+
+                    <div class="col-md-6">
+
+                        <label for="sujet" class="form-label">
+                            Sujet
+                        </label>
+
+                        <select class="form-select" id="sujet" required>
+
+                            <option value="" selected disabled>
+                                Choisir un sujet
+                            </option>
+
+                            <option value="commande">Commande</option>
+                            <option value="information">Demande d'information</option>
+                            <option value="reclamation">Réclamation</option>
+
+                        </select>
+
+                        <div class="invalid-feedback">
+                            Veuillez choisir un sujet.
+                        </div>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="produit" class="form-label">
+                            Téléphone souhaité
+                        </label>
+
+                        <select class="form-select" id="produit" required>
+
+                            <option value="" selected disabled>
+                                Choisir un téléphone
+                            </option>
+
+                            <option value="iPhone 15">iPhone 15</option>
+                            <option value="Samsung Galaxy">Samsung Galaxy</option>
+                            <option value="Xiaomi Redmi">Xiaomi Redmi</option>
+                            <option value="Autre produit">Autre produit</option>
+
+                        </select>
+
+                        <div class="invalid-feedback">
+                            Veuillez choisir un téléphone.
+                        </div>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <label for="message" class="form-label">
+                            Votre message
+                        </label>
+
+                        <textarea class="form-control" id="message"
+                            rows="5" placeholder="Écrivez votre message..."
+                            required></textarea>
+
+                        <div class="invalid-feedback">
+                            Veuillez écrire votre message.
+                        </div>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <div class="form-check">
+
+                            <input class="form-check-input" type="checkbox"
+                                id="consentement" required>
+
+                            <label class="form-check-label" for="consentement">
+                                J'accepte que mes informations soient utilisées
+                                pour répondre à ma demande.
+                            </label>
+
+                            <div class="invalid-feedback">
+                                Veuillez accepter cette condition.
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="col-12">
+
+                        <button type="submit"
+                            class="btn btn-primary btn-lg w-100">
+                            Envoyer ma demande
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODALE -->
+    <div class="modal fade" id="confirmationModal"
+        tabindex="-1" aria-labelledby="titreModal" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title fw-bold" id="titreModal">
+                        Demande vérifiée !
+                    </h5>
+
+                    <button type="button" class="btn-close"
+                        data-bs-dismiss="modal" aria-label="Fermer">
+                    </button>
+
+                </div>
+
+                <div class="modal-body text-center py-4">
+
+                    <p class="mb-0">
+                        Merci d'avoir contacté <strong>Phone Store</strong> !
+                        Votre formulaire a été vérifié avec succès.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button" class="btn btn-primary"
+                        data-bs-dismiss="modal">
+                        Fermer
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="py-4 bg-dark text-white">
+
+        <div class="container text-center">
+
+            <p class="mb-0">
+                © 2026 Phone Store. Tous droits réservés.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- BOOTSTRAP JAVASCRIPT -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JAVASCRIPT PERSONNALISÉ -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

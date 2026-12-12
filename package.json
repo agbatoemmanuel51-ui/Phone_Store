@@ -1,0 +1,16 @@
+{
+  "name": "mon-projet-bootstrap",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projet ECU4 Framework Bootstrap : site responsive de 3 pages, thème Sass",
+  "scripts": {
+    "build": "sass --load-path=node_modules --quiet-deps --silence-deprecation=import,global-builtin --style=compressed --no-source-map scss/custom.scss css/custom.css",
+    "watch": "sass --load-path=node_modules --quiet-deps --silence-deprecation=import,global-builtin --watch scss/custom.scss css/custom.css"
+  },
+  "dependencies": {
+    "bootstrap": "5.3.8"
+  },
+  "devDependencies": {
+    "sass": "^1.109.0"
+  }
+}

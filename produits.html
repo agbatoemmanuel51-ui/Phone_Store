@@ -1,0 +1,335 @@
+
+<!doctype html>
+<html lang="fr" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Découvrez nos smartphones et accessoires chez Phone Store.">
+
+    <title>Nos produits | Phone Store</title>
+
+    <link href="css/custom.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold" href="index.html">
+                Phone Store
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false"
+                aria-label="Afficher le menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="produits.html">Nos produits</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <button class="btn btn-outline-secondary ms-lg-3"
+                    id="basculeTheme" type="button">
+                    Mode sombre
+                </button>
+
+            </div>
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- TITRE -->
+        <div class="container mt-5">
+
+            <h1 class="text-center mb-4">Nos produits</h1>
+
+            <p class="text-center text-body-secondary mb-5">
+                Découvrez notre sélection de smartphones et accessoires.
+            </p>
+
+            <!-- PANIER -->
+            <div class="card shadow p-3 mb-5">
+
+                <h3 class="mb-3">
+                    🛒 Mon panier
+                    <span class="badge bg-warning text-dark" id="nombrePanier">0</span>
+                </h3>
+
+                <ul id="listePanier" class="list-group mb-3">
+                    <li class="list-group-item text-center">
+                        Votre panier est vide.
+                    </li>
+                </ul>
+
+                <h5 class="text-end">
+                    Total : <span id="totalPanier">0</span> FCFA
+                </h5>
+
+                <div class="text-end mt-3">
+                    <button class="btn btn-danger" id="viderPanier">
+                        Vider le panier
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- RECHERCHE ET FILTRE -->
+            <div class="row mb-4">
+
+                <div class="col-md-6 mb-2">
+                    <input type="text" id="rechercheProduit"
+                        class="form-control"
+                        placeholder="Rechercher un produit...">
+                </div>
+
+                <div class="col-md-6 mb-2">
+                    <select id="filtreCategorie" class="form-select">
+                        <option value="tous">Toutes les catégories</option>
+                        <option value="iphone">iPhone</option>
+                        <option value="samsung">Samsung</option>
+                        <option value="xiaomi">Xiaomi</option>
+                        <option value="tecno">Tecno</option>
+                        <option value="infinix">Infinix</option>
+                        <option value="pixel">Google Pixel</option>
+                        <option value="redmi">Redmi</option>
+                        <option value="accessoires">Accessoires</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- LISTE DES PRODUITS -->
+            <div class="row g-4">
+
+                <!-- IPHONE -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600"
+                            class="card-img-top"
+                            alt="iPhone 15"
+                            style="height: 220px; object-fit: contain; padding: 10px;">
+
+                        <div class="card-body">
+                            <h5 class="card-title">iPhone 15</h5>
+                            <p class="card-text">450 000 FCFA</p>
+
+                            <button class="btn btn-brand ajouter-panier"
+                                data-nom="iPhone 15"
+                                data-prix="450000">
+                                Ajouter au panier
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- SAMSUNG -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=600"
+                            class="card-img-top"
+                            alt="Samsung Galaxy"
+                            style="height: 220px; object-fit: contain; padding: 10px;">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Samsung Galaxy</h5>
+                            <p class="card-text">350 000 FCFA</p>
+
+                            <button class="btn btn-brand ajouter-panier"
+                                data-nom="Samsung Galaxy"
+                                data-prix="350000">
+                                Ajouter au panier
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- XIAOMI -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+                            class="card-img-top"
+                            alt="Xiaomi Redmi"
+                            style="height: 220px; object-fit: contain; padding: 10px;">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Xiaomi Redmi</h5>
+                            <p class="card-text">120 000 FCFA</p>
+
+                            <button class="btn btn-brand ajouter-panier"
+                                data-nom="Xiaomi Redmi"
+                                data-prix="120000">
+                                Ajouter au panier
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- ACCESSOIRES -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                            class="card-img-top"
+                            alt="Écouteurs Bluetooth"
+                            style="height: 220px; object-fit: contain; padding: 10px;">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Écouteurs Bluetooth</h5>
+                            <p class="card-text">15 000 FCFA</p>
+
+                            <button class="btn btn-brand ajouter-panier"
+                                data-nom="Écouteurs Bluetooth"
+                                data-prix="15000">
+                                Ajouter au panier
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- TECNO -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+                            class="card-img-top"
+                            alt="Tecno Spark"
+                            style="height: 220px; object-fit: contain; padding: 10px;">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Tecno Spark</h5>
+                            <p class="card-text">85 000 FCFA</p>
+
+                            <button class="btn btn-brand ajouter-panier"
+                                data-nom="Tecno Spark"
+                                data-prix="85000">
+                                Ajouter au panier
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- INFINIX -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600"
+                            class="card-img-top"
+                            alt="Infinix Note"
+                            style="height: 220px; object-fit: contain; padding: 10px;">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Infinix Note</h5>
+                            <p class="card-text">110 000 FCFA</p>
+
+                            <button class="btn btn-brand ajouter-panier"
+                                data-nom="Infinix Note"
+                                data-prix="110000">
+                                Ajouter au panier
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- GOOGLE PIXEL -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=600"
+                            class="card-img-top"
+                            alt="Google Pixel"
+                            style="height: 220px; object-fit: contain; padding: 10px;">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Google Pixel</h5>
+                            <p class="card-text">280 000 FCFA</p>
+
+                            <button class="btn btn-brand ajouter-panier"
+                                data-nom="Google Pixel"
+                                data-prix="280000">
+                                Ajouter au panier
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- REDMI NOTE -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 shadow">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600"
+                            class="card-img-top"
+                            alt="Redmi Note"
+                            style="height: 220px; object-fit: contain; padding: 10px;">
+
+                        <div class="card-body">
+                            <h5 class="card-title">Redmi Note</h5>
+                            <p class="card-text">150 000 FCFA</p>
+
+                            <button class="btn btn-brand ajouter-panier"
+                                data-nom="Redmi Note"
+                                data-prix="150000">
+                                Ajouter au panier
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center p-4 mt-5">
+        <p class="mb-0">
+            © 2026 Phone Store - Tous droits réservés.
+        </p>
+    </footer>
+
+    <!-- JAVASCRIPT BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- NOTRE JAVASCRIPT -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

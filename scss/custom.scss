@@ -1,0 +1,203 @@
+
+// ===================================
+// PHONE STORE - PERSONNALISATION
+// ===================================
+
+// 1. Couleurs principales
+$primary: #c49a36;
+$secondary: #212121;
+$dark: #151515;
+$light: #f8f8f8;
+
+// 2. Personnalisation Bootstrap
+$body-bg: #ffffff;
+$body-color: #212121;
+
+$border-radius: 0.75rem;
+$border-radius-lg: 1rem;
+
+$font-family-sans-serif: Arial, sans-serif;
+
+// 3. Importation de Bootstrap
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// ===================================
+// 4. DESIGN GÉNÉRAL
+// ===================================
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+section {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 700;
+}
+
+// ===================================
+// 5. SECTION PRINCIPALE
+// ===================================
+
+.hero {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
+    url("https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1600");
+
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+  color: white;
+}
+
+// ===================================
+// 6. BOUTONS
+// ===================================
+
+.btn-brand {
+  background-color: $primary;
+  color: $dark;
+  border: 1px solid $primary;
+  font-weight: bold;
+  padding: 10px 22px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #a77e22;
+    border-color: #a77e22;
+    color: white;
+    transform: translateY(-2px);
+  }
+}
+
+.btn-primary {
+  font-weight: 600;
+}
+
+// ===================================
+// 7. CARTES
+// ===================================
+
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  }
+
+  .card-body {
+    padding: 20px;
+  }
+
+  .card-title {
+    font-weight: bold;
+  }
+}
+
+// ===================================
+// 8. IMAGES
+// ===================================
+
+.carousel-img {
+  height: 350px;
+  object-fit: cover;
+}
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+// ===================================
+// 9. NAVBAR
+// ===================================
+
+.navbar {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+
+  .navbar-brand {
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .nav-link {
+    font-weight: 600;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: $primary;
+    }
+  }
+}
+
+// ===================================
+// 10. FORMULAIRES
+// ===================================
+
+.form-control,
+.form-select {
+  padding: 11px 14px;
+  border-radius: 10px;
+
+  &:focus {
+    border-color: $primary;
+    box-shadow: 0 0 0 0.2rem rgba(196, 154, 54, 0.2);
+  }
+}
+
+// ===================================
+// 11. PANIER
+// ===================================
+
+#listePanier {
+  padding-left: 0;
+  list-style: none;
+
+  li {
+    padding: 12px;
+    border-bottom: 1px solid #eeeeee;
+  }
+}
+
+// ===================================
+// 12. PIED DE PAGE
+// ===================================
+
+footer {
+  background-color: $dark;
+  color: white;
+  padding: 30px 0;
+}
+
+// ===================================
+// 13. RESPONSIVE
+// ===================================
+
+@media (max-width: 576px) {
+  .hero {
+    padding: 60px 15px;
+    text-align: center;
+  }
+
+  .carousel-img {
+    height: 230px;
+  }
+
+  .card-img-top {
+    height: 180px;
+  }
+
+  section {
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+}
